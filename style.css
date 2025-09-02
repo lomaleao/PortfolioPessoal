@@ -1,0 +1,82 @@
+/* Formatação da página */
+* {
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+/* Formatação de texto */
+header {
+    text-align: center;
+    background-color: #000000;
+    color: white;
+    padding: 40px 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 45px;
+}
+
+/* Formatação da lista */
+ul {
+    list-style: none;
+    padding: 0;
+    background-color: rgb(96, 9, 9);
+    text-align: center;
+}
+
+ul li {
+    display: inline;
+}
+
+ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 40px;
+    display: inline-block;
+}
+
+ul li a:hover {
+    background-color: #c07474;
+}
+
+/* Formatação do conteúdo principal da página */
+main {
+    padding: 40px;
+    margin: 40px auto;
+    max-width: 1000px;
+    border-radius: 10px;
+    background-color: #f4f4f4;
+}
+
+main h2 {
+    text-align: center;
+}
+
+main a img{
+    display: block;
+    object-fit: contain;
+}
+
+main p {
+    margin: 10px 0;
+    text-align: center;
+}
+
+
+/* Formatação do formulário */
+form{
+    font-size: 20px;
+}
+
+/* Formatação por id dos textos da página do portfólio */
+#linkimg{
+    margin: 0;
+}
+
+#observacao{
+    text-align: left;
+    font-size: 10px;
+}
